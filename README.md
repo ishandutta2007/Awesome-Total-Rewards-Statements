@@ -55,64 +55,64 @@ The global compensation management and total rewards software market is estimate
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Apache Superset](https://github.com/apache/superset)** <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Superset](https://github.com/apache/superset)** <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise open-source data visualization platform for analyzing compensation equity, benefits utilization, and total rewards distribution across departments.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub stars"/></a>  
+- **[NocoDB](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source Airtable alternative that turns relational HR and payroll databases into collaborative compensation modeling and salary-band spreadsheets.
 
-- **[Typst](https://github.com/typst/typst)** <a href="https://github.com/typst/typst/stargazers"><img src="https://img.shields.io/github/stars/typst/typst?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Typst](https://github.com/typst/typst)** <a href="https://github.com/typst/typst/stargazers"><img src="https://img.shields.io/github/stars/typst/typst?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern, fast open-source markup-based typesetting system ideal for programmatically generating crisp, high-volume PDF Total Rewards Statements.
 
-- **[Odoo (HR, Payroll & Benefits Suite)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Odoo (HR, Payroll & Benefits Suite)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modular open-source ERP unifying base compensation, commissions, employer-paid benefits, expenses, and QWeb PDF report templates for annual total rewards statements.
 
-- **[Metabase](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Metabase](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source business intelligence platform used by People Ops teams to build interactive compensation dashboards, pay-band charts, and embedded employee reward views.
 
-- **[ToolJet](https://github.com/ToolJet/ToolJet)** <a href="https://github.com/ToolJet/ToolJet/stargazers"><img src="https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ToolJet](https://github.com/ToolJet/ToolJet)** <a href="https://github.com/ToolJet/ToolJet/stargazers"><img src="https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source low-code framework for connecting HRIS, payroll, and equity databases into a unified interactive Total Rewards web application.
 
-- **[Appsmith](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source internal tool builder used to assemble secure employee self-service portals displaying interactive salary, bonus, and benefits breakdowns.
 
-- **[Directus](https://github.com/directus/directus)** <a href="https://github.com/directus/directus/stargazers"><img src="https://img.shields.io/github/stars/directus/directus?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Directus](https://github.com/directus/directus)** <a href="https://github.com/directus/directus/stargazers"><img src="https://img.shields.io/github/stars/directus/directus?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source data platform and headless CMS for building custom employee compensation portals and APIs on top of SQL HRIS databases.
 
-- **[Budibase](https://github.com/Budibase/budibase)** <a href="https://github.com/Budibase/budibase/stargazers"><img src="https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Budibase](https://github.com/Budibase/budibase)** <a href="https://github.com/Budibase/budibase/stargazers"><img src="https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source low-code platform for rapidly building internal Total Rewards calculators, offer letter generators, and HR compensation portals.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="GitHub stars"/></a>  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source document signing and PDF generation platform useful for delivering, tracking, and signing annual total compensation letters.
 
-- **[React-PDF (@react-pdf/renderer)](https://github.com/diegomura/react-pdf)** <a href="https://github.com/diegomura/react-pdf/stargazers"><img src="https://img.shields.io/github/stars/diegomura/react-pdf?style=social&color=white" alt="GitHub stars"/></a>  
+- **[React-PDF (@react-pdf/renderer)](https://github.com/diegomura/react-pdf)** <a href="https://github.com/diegomura/react-pdf/stargazers"><img src="https://img.shields.io/github/stars/diegomura/react-pdf?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source React library for building dynamic, component-based PDF compensation breakdowns and visual charts on the server or client.
 
-- **[Gotenberg](https://github.com/gotenberg/gotenberg)** <a href="https://github.com/gotenberg/gotenberg/stargazers"><img src="https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** <a href="https://github.com/gotenberg/gotenberg/stargazers"><img src="https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white" alt="GitHub_Stars"/></a>  
   Stateless, Docker-powered open-source API for converting HTML, Markdown, and Office templates into polished PDF documents at scale.
 
-- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** <a href="https://github.com/Kozea/WeasyPrint/stargazers"><img src="https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white" alt="GitHub stars"/></a>  
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** <a href="https://github.com/Kozea/WeasyPrint/stargazers"><img src="https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white" alt="GitHub_Stars"/></a>  
   Popular open-source Python visual rendering engine that converts HTML and CSS templates directly into high-resolution, print-ready PDF Total Rewards Statements.
 
-- **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub_Stars"/></a>  
   Comprehensive open-source HR and payroll platform storing salary structures, tax deductions, employer benefit contributions, and customizable print/PDF salary & rewards slips.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** <a href="https://github.com/evidence-dev/evidence/stargazers"><img src="https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Evidence](https://github.com/evidence-dev/evidence)** <a href="https://github.com/evidence-dev/evidence/stargazers"><img src="https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source code-driven business intelligence framework allowing teams to build clean, interactive Markdown + SQL compensation reports and personalized statements.
 
-- **[Carbone](https://github.com/carboneio/carbone)** <a href="https://github.com/carboneio/carbone/stargazers"><img src="https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Carbone](https://github.com/carboneio/carbone)** <a href="https://github.com/carboneio/carbone/stargazers"><img src="https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-performance open-source report and document generator that populates DOCX, XLSX, and ODT templates with JSON payroll/benefits data to output PDFs.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern open-source Django HRMS managing salary components, allowances, deductions, bonuses, and employee self-service compensation portals.
 
-- **[JasperReports Library](https://github.com/TIBCOSoftware/jasperreports)** <a href="https://github.com/TIBCOSoftware/jasperreports/stargazers"><img src="https://img.shields.io/github/stars/TIBCOSoftware/jasperreports?style=social&color=white" alt="GitHub stars"/></a>  
+- **[JasperReports Library](https://github.com/TIBCOSoftware/jasperreports)** <a href="https://github.com/TIBCOSoftware/jasperreports/stargazers"><img src="https://img.shields.io/github/stars/TIBCOSoftware/jasperreports?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise open-source Java reporting engine ideal for batch-generating complex, multi-chart PDF Total Rewards Statements from SQL databases.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="GitHub_Stars"/></a>  
   Established open-source HRIS featuring centralized employee salary histories, pay grades, benefit tracking, and customizable reporting exports.
 
-- **[OpenHRMS](https://github.com/CybroOdoo/OpenHRMS)** <a href="https://github.com/CybroOdoo/OpenHRMS/stargazers"><img src="https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenHRMS](https://github.com/CybroOdoo/OpenHRMS)** <a href="https://github.com/CybroOdoo/OpenHRMS/stargazers"><img src="https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source human resource management suite extending Odoo with granular salary rules, allowances, loans, and automated compensation summaries.
 
 ## 🤝 How to Contribute

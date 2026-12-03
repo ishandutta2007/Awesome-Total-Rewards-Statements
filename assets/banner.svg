@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="240" role="img" aria-label="Awesome Total Rewards Statements Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="240" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle animated background elements (strictly behind foreground text) -->
+  <g opacity="0.55">
+    <circle cx="120" cy="60" r="46" fill="url(#pillGrad)">
+      <animate attributeName="cy" values="60;48;60" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="780" cy="180" r="58" fill="url(#pillGrad)">
+      <animate attributeName="cy" values="180;164;180" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="650" y="34" width="160" height="28" rx="14" fill="url(#pillGrad)">
+      <animate attributeName="x" values="650;670;650" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="75" y="172" width="140" height="24" rx="12" fill="url(#pillGrad)">
+      <animate attributeName="x" values="75;95;75" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Animated flow line -->
+    <path d="M 40 205 Q 250 165 450 195 T 860 175" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g>
+    <rect x="330" y="44" width="240" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="450" y="61" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc" letter-spacing="1.2">
+      COMPENSATION &amp; BENEFITS ECOSYSTEM
+    </text>
+
+    <text x="450" y="118" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Total Rewards Statements
+    </text>
+
+    <rect x="360" y="134" width="180" height="4" rx="2" fill="url(#accentGrad)"/>
+
+    <text x="450" y="168" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for Total Compensation
+    </text>
+  </g>
+</svg>

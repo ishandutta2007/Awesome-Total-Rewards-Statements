@@ -1,8 +1,14 @@
-# Awesome-Total-Rewards-Statements
+![Awesome Total Rewards Statements Banner](assets/banner.svg)
 
-## Top Total Rewards Statements Tools Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 💎 Awesome-Total-Rewards-Statements
 
+## 🚀 Top Total Rewards Statements Tools Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 
@@ -10,37 +16,29 @@
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Total Rewards Statements**. These tools aggregate base salary, bonuses, equity grants, employer-paid benefits, retirement contributions, and perks into clear, interactive or downloadable statements that communicate the full value of an employee's compensation package.
-
-
 
 **Examples** include Paylocity Total Rewards Statements, Pave, Carta Total Compensation, beqom, Figures, Payscale, CompTrak, Benefitfocus, Rippling, and Workday (the category leaders).
 
-
-
 **Open-source emphasis**: Dedicated open-source total rewards portals are rare, so this section is heavily expanded with every major active open-source project for HRIS & payroll data sources, cap-table/equity management, programmatic PDF statement generators, self-service employee portals, and compensation analytics dashboards — ideal for People Ops engineers, HRIS administrators, and compensation teams building transparent total rewards systems.
-
-
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Table of Contents
+## 📊 Sector Overview & Market Dynamics
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+The global compensation management and total rewards software market is estimated at **$2.5B–$3.5B+** annually (within the broader $30B+ HCM software ecosystem), driven by pay transparency regulations and rising demand for unified equity, benefits, and cash visibility. The sector is **moderately fragmented**: enterprise suites like Workday and Rippling bundle total rewards into broader HCM ecosystems, while specialized point solutions (Pave, Carta, beqom, Figures) compete on real-time benchmarking and complex compensation modeling rather than a single winner-take-all monopoly.
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,151 +53,69 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[CompTrak](https://comptrak.com)** | Enterprise compensation management software automating merit cycles, variable pay, long-term incentives, and branded Total Rewards Statements. | Custom enterprise quote per headcount & modules | No free plan or free trial; live demo & scoping required | Acquired by HRSoft (2023; private terms) |
 | **[Figures](https://figures.hr)** | European-focused compensation management and benchmarking platform providing transparent total rewards statements, salary bands, and pay equity analytics. | ~$1,700–$2,500/yr (€4,000+ est. European entry) | No free plan or free trial; sales demo required | ~$8.7M–$13M+ total funding (Seed stage) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-
-
-- **[Frappe HR (ERPNext)](https://github.com)**  
-
-  Comprehensive open-source HR and payroll platform storing salary structures, tax deductions, employer benefit contributions, and customizable print/PDF salary & rewards slips.
-
-
-
-- **[Odoo (HR, Payroll & Benefits Suite)](https://github.com)**  
-
-  Modular open-source ERP unifying base compensation, commissions, employer-paid benefits, expenses, and QWeb PDF report templates for annual total rewards statements.
-
-
-
-- **[Horilla](https://github.com)**  
-
-  Modern open-source Django HRMS managing salary components, allowances, deductions, bonuses, and employee self-service compensation portals.
-
-
-
-- **[OrangeHRM](https://github.com)**  
-
-  Established open-source HRIS featuring centralized employee salary histories, pay grades, benefit tracking, and customizable reporting exports.
-
-
-
-- **[OpenHRMS](https://github.com)**  
-
-  Open-source human resource management suite extending Odoo with granular salary rules, allowances, loans, and automated compensation summaries.
-
-
-
-- **[WeasyPrint](https://github.com)**  
-
-  Popular open-source Python visual rendering engine that converts HTML and CSS templates directly into high-resolution, print-ready PDF Total Rewards Statements.
-
-
-
-- **[Gotenberg](https://github.com)**  
-
-  Stateless, Docker-powered open-source API for converting HTML, Markdown, and Office templates into polished PDF documents at scale.
-
-
-
-- **[Carbone](https://github.com)**  
-
-  High-performance open-source report and document generator that populates DOCX, XLSX, and ODT templates with JSON payroll/benefits data to output PDFs.
-
-
-
-- **[JasperReports Library](https://github.com)**  
-
-  Enterprise open-source Java reporting engine ideal for batch-generating complex, multi-chart PDF Total Rewards Statements from SQL databases.
-
-
-
-- **[React-PDF (@react-pdf/renderer)](https://github.com)**  
-
-  Open-source React library for building dynamic, component-based PDF compensation breakdowns and visual charts on the server or client.
-
-
-
-- **[Metabase](https://github.com)**  
-
-  Open-source business intelligence platform used by People Ops teams to build interactive compensation dashboards, pay-band charts, and embedded employee reward views.
-
-
-
-- **[Apache Superset](https://github.com)**  
-
+- **[Apache Superset](https://github.com/apache/superset)** <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="GitHub stars"/></a>  
   Enterprise open-source data visualization platform for analyzing compensation equity, benefits utilization, and total rewards distribution across departments.
 
-
-
-- **[Evidence](https://github.com)**  
-
-  Open-source code-driven business intelligence framework allowing teams to build clean, interactive Markdown + SQL compensation reports and personalized statements.
-
-
-
-- **[Appsmith](https://github.com)**  
-
-  Open-source internal tool builder used to assemble secure employee self-service portals displaying interactive salary, bonus, and benefits breakdowns.
-
-
-
-- **[Budibase](https://github.com)**  
-
-  Open-source low-code platform for rapidly building internal Total Rewards calculators, offer letter generators, and HR compensation portals.
-
-
-
-- **[ToolJet](https://github.com)**  
-
-  Open-source low-code framework for connecting HRIS, payroll, and equity databases into a unified interactive Total Rewards web application.
-
-
-
-- **[NocoDB](https://github.com)**  
-
+- **[NocoDB](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub stars"/></a>  
   Open-source Airtable alternative that turns relational HR and payroll databases into collaborative compensation modeling and salary-band spreadsheets.
 
+- **[Typst](https://github.com/typst/typst)** <a href="https://github.com/typst/typst/stargazers"><img src="https://img.shields.io/github/stars/typst/typst?style=social&color=white" alt="GitHub stars"/></a>  
+  Modern, fast open-source markup-based typesetting system ideal for programmatically generating crisp, high-volume PDF Total Rewards Statements.
 
+- **[Odoo (HR, Payroll & Benefits Suite)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"/></a>  
+  Modular open-source ERP unifying base compensation, commissions, employer-paid benefits, expenses, and QWeb PDF report templates for annual total rewards statements.
 
-- **[Grist](https://github.com)**  
+- **[Metabase](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source business intelligence platform used by People Ops teams to build interactive compensation dashboards, pay-band charts, and embedded employee reward views.
 
-  Open-source modern relational spreadsheet combining Python formulas with granular row/column access rules—ideal for modeling compensation cycles and benefit valuations.
+- **[ToolJet](https://github.com/ToolJet/ToolJet)** <a href="https://github.com/ToolJet/ToolJet/stargazers"><img src="https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source low-code framework for connecting HRIS, payroll, and equity databases into a unified interactive Total Rewards web application.
 
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source internal tool builder used to assemble secure employee self-service portals displaying interactive salary, bonus, and benefits breakdowns.
 
+- **[Directus](https://github.com/directus/directus)** <a href="https://github.com/directus/directus/stargazers"><img src="https://img.shields.io/github/stars/directus/directus?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source data platform and headless CMS for building custom employee compensation portals and APIs on top of SQL HRIS databases.
 
-- **[authentik](https://github.com)**  
+- **[Budibase](https://github.com/Budibase/budibase)** <a href="https://github.com/Budibase/budibase/stargazers"><img src="https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source low-code platform for rapidly building internal Total Rewards calculators, offer letter generators, and HR compensation portals.
 
-  Open-source Identity Provider (IdP) providing SSO and strict access authentication so employees can securely view their private compensation statements.
+- **[DocuSeal](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source document signing and PDF generation platform useful for delivering, tracking, and signing annual total compensation letters.
 
+- **[React-PDF (@react-pdf/renderer)](https://github.com/diegomura/react-pdf)** <a href="https://github.com/diegomura/react-pdf/stargazers"><img src="https://img.shields.io/github/stars/diegomura/react-pdf?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source React library for building dynamic, component-based PDF compensation breakdowns and visual charts on the server or client.
 
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** <a href="https://github.com/gotenberg/gotenberg/stargazers"><img src="https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white" alt="GitHub stars"/></a>  
+  Stateless, Docker-powered open-source API for converting HTML, Markdown, and Office templates into polished PDF documents at scale.
 
-- **[n8n](https://github.com)**  
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** <a href="https://github.com/Kozea/WeasyPrint/stargazers"><img src="https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white" alt="GitHub stars"/></a>  
+  Popular open-source Python visual rendering engine that converts HTML and CSS templates directly into high-resolution, print-ready PDF Total Rewards Statements.
 
-  Fair-code/open-source workflow automation tool used to pull payroll and benefits figures, trigger PDF statement generation, and distribute encrypted statements via email or Slack.
+- **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars"/></a>  
+  Comprehensive open-source HR and payroll platform storing salary structures, tax deductions, employer benefit contributions, and customizable print/PDF salary & rewards slips.
 
+- **[Evidence](https://github.com/evidence-dev/evidence)** <a href="https://github.com/evidence-dev/evidence/stargazers"><img src="https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source code-driven business intelligence framework allowing teams to build clean, interactive Markdown + SQL compensation reports and personalized statements.
 
+- **[Carbone](https://github.com/carboneio/carbone)** <a href="https://github.com/carboneio/carbone/stargazers"><img src="https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white" alt="GitHub stars"/></a>  
+  High-performance open-source report and document generator that populates DOCX, XLSX, and ODT templates with JSON payroll/benefits data to output PDFs.
 
-### Additional Strong Open-Source Options
+- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub stars"/></a>  
+  Modern open-source Django HRMS managing salary components, allowances, deductions, bonuses, and employee self-service compensation portals.
 
+- **[JasperReports Library](https://github.com/TIBCOSoftware/jasperreports)** <a href="https://github.com/TIBCOSoftware/jasperreports/stargazers"><img src="https://img.shields.io/github/stars/TIBCOSoftware/jasperreports?style=social&color=white" alt="GitHub stars"/></a>  
+  Enterprise open-source Java reporting engine ideal for batch-generating complex, multi-chart PDF Total Rewards Statements from SQL databases.
 
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="GitHub stars"/></a>  
+  Established open-source HRIS featuring centralized employee salary histories, pay grades, benefit tracking, and customizable reporting exports.
 
-- **[Typst](https://github.com)** for ultra-fast, programmable typesetting of clean, modern PDF Total Rewards Statements and offer letters.
+- **[OpenHRMS](https://github.com/CybroOdoo/OpenHRMS)** <a href="https://github.com/CybroOdoo/OpenHRMS/stargazers"><img src="https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source human resource management suite extending Odoo with granular salary rules, allowances, loans, and automated compensation summaries.
 
-- **[Dolibarr ERP & CRM](https://github.com)** for lightweight SMB tracking of employee salaries, expense reimbursements, and PDF document generation.
-
-- **[dbt Core](https://github.com)** for modeling unified Total Rewards data marts combining payroll, equity, 401(k)/pension match, and healthcare costs.
-
-- **[Paperless-ngx](https://github.com)** for secure OCR archiving and tagging of annual compensation letters, tax forms, and benefit summaries.
-
-- **[DocuSeal](https://github.com)** for self-hosted e-signatures on annual compensation review letters, bonus agreements, and equity grant notices.
-
-
-
-**Frameworks for building custom systems**: Combine **Frappe HR** or **Odoo** (payroll & benefits source of truth), **dbt Core + Grist** (compensation & benefits valuation modeling), **WeasyPrint** or **Gotenberg** (branded PDF statement generation), and **Appsmith + authentik** (SSO-protected employee self-service portal) for a complete open-source Total Rewards Statements platform.
-
-
-
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -217,10 +133,23 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Total Rewards Statements contain highly confidential compensation, equity, tax, and benefits PII; implementations must comply with GDPR, SOC 2, HIPAA, CCPA, and local pay-transparency regulations.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Total-Rewards-Statements&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Total-Rewards-Statements&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Total Rewards Statements**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your People Ops, HRIS, or engineering network
+
+If you'd like to support ongoing maintenance and curation, you can also buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕.

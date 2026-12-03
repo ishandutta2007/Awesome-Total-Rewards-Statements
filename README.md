@@ -42,69 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Paylocity Total Rewards Statements](https://paylocity.com)**  
-
-  Interactive total compensation statement generator inside Paylocity HCM that visualizes salary, bonuses, employer-paid benefits, and retirement contributions.
-
-
-
-- **[Pave](https://pave.com)**  
-
-  Real-time compensation management and benchmarking platform featuring interactive Total Rewards portals, offer letter builders, and merit cycle planning.
-
-
-
-- **[Carta Total Compensation](https://carta.com)**  
-
-  Equity and compensation platform combining cap table data, live equity valuations, salary benchmarks, and interactive total rewards summaries.
-
-
-
-- **[beqom](https://beqom.com)**  
-
-  Enterprise total compensation and performance management solution offering personalized total rewards statements, bonus modeling, and global pay equity tools.
-
-
-
-- **[Figures](https://figures.hr)**  
-
-  European-focused compensation management and benchmarking platform providing transparent total rewards statements, salary bands, and pay equity analytics.
-
-
-
-- **[Payscale](https://payscale.com)**  
-
-  Compensation data and software platform enabling organizations to model pay structures and generate customized total compensation statements for employees.
-
-
-
-- **[CompTrak](https://comptrak.com)**  
-
-  Enterprise compensation management software automating merit cycles, variable pay, long-term incentives, and branded Total Rewards Statements.
-
-
-
-- **[Benefitfocus](https://benefitfocus.com)**  
-
-  Cloud benefits administration platform featuring personalized total compensation statements that highlight employer health, wellness, and retirement investments.
-
-
-
-- **[Rippling](https://rippling.com)**  
-
-  Unified workforce platform pulling live payroll, benefits, and equity data from its Employee Graph into automated total compensation overviews.
-
-
-
-- **[Workday HCM (Compensation & Benefits)](https://workday.com)**  
-
-  Enterprise cloud HCM suite offering configurable Total Rewards statements combining base pay, allowances, stock grants, and employer benefit contributions.
-
-
-
-
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Workday HCM (Compensation & Benefits)](https://workday.com)** | Enterprise cloud HCM suite offering configurable Total Rewards statements combining base pay, allowances, stock grants, and employer benefit contributions. | ~$14–$40+ PEPM (Core HCM est.; ~$100K+/yr min) | No free plan or Core HCM trial; 30-day free trial for Adaptive Planning add-on only | ~$41B–$45B market cap (~$9.6B–$10.4B annual revenue) |
+| **[Rippling](https://rippling.com)** | Unified workforce platform pulling live payroll, benefits, and equity data from its Employee Graph into automated total compensation overviews. | $8 PEPM + ~$35–$40/mo base fee (~$15–$40+ PEPM with modules) | No free plan or standard free trial; guided demos & VC-backed startup promos only | $16.8B valuation ($1B+ ARR) |
+| **[Paylocity Total Rewards Statements](https://paylocity.com)** | Interactive total compensation statement generator inside Paylocity HCM that visualizes salary, bonuses, employer-paid benefits, and retirement contributions. | ~$22–$32+ PEPM (est.; ~$33.5K median ACV) | No free plan or free trial; live sales demo required | ~$9.1B market cap (~$1.3B+ TTM revenue) |
+| **[Carta Total Compensation](https://carta.com)** | Equity and compensation platform combining cap table data, live equity valuations, salary benchmarks, and interactive total rewards summaries. | ~$14K–$15K+/yr (est. median ACV for paid tiers + CTC add-on) | Carta Launch free forever for cap table (up to 25 stakeholders & $1M raised); CTC requires paid tier | Multi-billion dollar private valuation |
+| **[Pave](https://pave.com)** | Real-time compensation management and benchmarking platform featuring interactive Total Rewards portals, offer letter builders, and merit cycle planning. | Custom quote per headcount & modules (Total Rewards is an add-on) | Market Data Lite free forever (real-time salary/equity benchmarks); no trial for paid workflows | $1.6B valuation (Series C) |
+| **[Benefitfocus](https://benefitfocus.com)** | Cloud benefits administration platform featuring personalized total compensation statements that highlight employer health, wellness, and retirement investments. | Custom enterprise quote per employee & modules | No free plan or free trial; sales demo required | $570M acquisition valuation (~$263.1M FY21 revenue) |
+| **[beqom](https://beqom.com)** | Enterprise total compensation and performance management solution offering personalized total rewards statements, bonus modeling, and global pay equity tools. | ~$50,000+/yr (CHF 50K+ est. entry package) | No free plan or free trial; guided PoC & demo required | ~$340M–$360M total funding (~$30M–$46M+ est. ARR) |
+| **[Payscale](https://payscale.com)** | Compensation data and software platform enabling organizations to model pay structures and generate customized total compensation statements for employees. | ~$6,800–$40,000+/yr (~$15,893 median ACV) | Free consumer salary lookups only; no free software tier or trial | $325M acquisition valuation (Francisco Partners) |
+| **[CompTrak](https://comptrak.com)** | Enterprise compensation management software automating merit cycles, variable pay, long-term incentives, and branded Total Rewards Statements. | Custom enterprise quote per headcount & modules | No free plan or free trial; live demo & scoping required | Acquired by HRSoft (2023; private terms) |
+| **[Figures](https://figures.hr)** | European-focused compensation management and benchmarking platform providing transparent total rewards statements, salary bands, and pay equity analytics. | ~$1,700–$2,500/yr (€4,000+ est. European entry) | No free plan or free trial; sales demo required | ~$8.7M–$13M+ total funding (Seed stage) |
 
 ## Open-Source GitHub Projects
 
